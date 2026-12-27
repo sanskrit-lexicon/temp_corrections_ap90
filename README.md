@@ -61,3 +61,7 @@ technical, or proper-name forms).
 _Dr. Mārcis Gasūns_
 
 **AI surface:** n/a: data-only, not a drain pick. (H5173, 20-09-2026)
+
+## License
+
+The dictionary texts and correction lists are licensed under [CC BY-SA 4.0](https://github.com/sanskrit-lexicon/temp_corrections_ap90/blob/main/LICENSE), like the Cologne data they come from. `Apte.S2H-.Names.of.works.or.authors.pdf` is not covered: it comes from a later printed edition.
